@@ -1,12 +1,18 @@
 # Moonwake · 七音湖面
 
+**[▶ 点亮七盏灯 · Play Moonwake ↗](https://zkx835.github.io/moonwake/)**
+
+轻点湖面七次，或在键盘上按 2、5、7、6、4、5、2。
+
+Tap the lake seven times or play 2, 5, 7, 6, 4, 5, 2 on the keyboard.
+
 Compose a seven-note phrase with floating lanterns in a browser-based audiovisual sketch.
 
 在湖面点下七个音符，听它们组成一小段旋律。每次选择都让画面出现变化，让第一次接触音乐的人也有清晰的结束点。
 
 ![Moonwake · 七音湖面 · local preview](docs/preview.png)
 
-## 快速体验 / Quick start
+## 本地运行 / Run locally
 
 Modern browser · Canvas · Web Audio · optional Python 3
 
